@@ -1,0 +1,13 @@
+{
+  "items": [],
+  "bids": [],
+  "users": [
+    {
+      "id": 1765603135067,
+      "username": "lana",
+      "email": "lana@example.com",
+      "password": "$2b$10$K3dlfiXh1Ohv4LDCoiA3W.lkzdxYkXfsCR9DuQ6oFc8VafFtqMPDK",
+      "createdAt": "2025-12-13T05:18:55.067Z"
+    }
+  ]
+}
